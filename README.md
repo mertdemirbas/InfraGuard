@@ -1,5 +1,7 @@
 # InfraGuard
 
+[![Tests](https://github.com/mertdemirbas/InfraGuard/actions/workflows/tests.yml/badge.svg)](https://github.com/mertdemirbas/InfraGuard/actions/workflows/tests.yml)
+
 A lightweight, read-only Linux infrastructure health checker for system administrators and small operations teams. It runs on demand, needs no agent, and uses only the Python standard library. Early-stage project; production validation and external adoption have not yet been established.
 
 ## Quick start
@@ -35,3 +37,10 @@ Issues and pull requests are welcome. Include a reproducible example, expected b
 ## License
 
 MIT; see [LICENSE](LICENSE).
+
+## Related projects
+
+- [ClusterWatch](https://github.com/mertdemirbas/ClusterWatch) — Pacemaker XML snapshot analysis.
+- [LogPilot](https://github.com/mertdemirbas/LogPilot) — Local log and Oracle error-code summaries.
+
+These are independent early-stage projects; the links do not imply implemented integrations.
